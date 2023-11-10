@@ -1,0 +1,53 @@
+# `/home [name | del | set | list] [name]`
+
+## Usage
+
+`/home` - teleports you to your default home (named `home`)
+
+`/home [name]` - teleports you to the home with the name `name`
+
+`/home set [name]`
+
+`/home add [name]` - sets the location of the home with the name `name`
+
+`/home del [name]`
+
+`/home delete [name]`
+
+`/home rm [name]`
+
+`/home remove [name]` - deletes the home with the name `name`
+
+`/home list` - lists your available homes
+
+## `/sethome [name]`
+
+Functionally identical to `/home set [name]`
+
+Aliases: `addhome`
+
+## `/delhome [name]`
+
+Functionally identical to `/home del [name]`
+
+Aliases: `deletehome`, `rmhome`, `removehome`
+
+# `/warp [name | list]`
+
+## Usage
+
+`/warp [name]` - warps you to the warp with the name `name`
+
+`/warp list` - lists the available warps
+
+## `/setwarp [name]`
+
+Sets the location of a warp with the name `name`
+
+Aliases: `addwarp`
+
+## `/delwarp [name]`
+
+Deletes the warp with the name `name`
+
+Aliases: `deletewarp`, `rmwarp`, `removewarp`
