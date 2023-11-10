@@ -24,7 +24,7 @@
 
 Functionally identical to `/home set [name]`
 
-Aliases: `addhome`
+Aliases: `addhome`, `createhome`
 
 ## `/delhome [name]`
 
@@ -44,10 +44,27 @@ Aliases: `deletehome`, `rmhome`, `removehome`
 
 Sets the location of a warp with the name `name`
 
-Aliases: `addwarp`
+Aliases: `addwarp`, `createwarp`
 
 ## `/delwarp [name]`
 
 Deletes the warp with the name `name`
 
 Aliases: `deletewarp`, `rmwarp`, `removewarp`
+
+# `/spawn`
+
+Teleports you to the configured spawn location
+
+## `/setspawn`
+
+Sets the server's spawn location
+
+Aliases: `addspawn`, `createspawn`
+
+
+## `/delspawn`
+
+Remove the server's spawn location
+
+Aliases: `deletespawn`, `rmspawn`, `removespawn`
