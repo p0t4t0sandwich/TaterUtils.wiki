@@ -1,6 +1,8 @@
-# `/home [name | del | set | list] [name]`
+# Home
 
 ## Usage
+
+`/home [name | del | set | list] [name]`
 
 `/home` - teleports you to your default home (named `home`)
 
@@ -32,9 +34,53 @@ Functionally identical to `/home del [name]`
 
 Aliases: `deletehome`, `rmhome`, `removehome`
 
-# `/warp [name | list]`
+# Send
+
+`/send <player> <server>`
+
+A proxy command to send a `player` to the specified `server`
+
+# Spawn
+
+`/spawn`
+
+Teleports you to the configured spawn location
+
+## `/setspawn`
+
+Sets the server's spawn location
+
+Aliases: `addspawn`, `createspawn`
+
+## `/delspawn`
+
+Remove the server's spawn location
+
+Aliases: `deletespawn`, `rmspawn`, `removespawn`
+
+# TPA
+
+`/tpa <player>` - sends a teleport request to the player `player`
+
+## `/tphere <player>`
+
+Sends a request to teleport `player` to you
+
+Aliases: `tpahere`
+
+## `/tpaccept`
+
+Accepts a pending teleport request
+
+## `/tpdeny`
+
+Denies a pending teleport request
+
+# Warp
 
 ## Usage
+
+`/warp [name | list]`
 
 `/warp [name]` - warps you to the warp with the name `name`
 
@@ -51,20 +97,3 @@ Aliases: `addwarp`, `createwarp`
 Deletes the warp with the name `name`
 
 Aliases: `deletewarp`, `rmwarp`, `removewarp`
-
-# `/spawn`
-
-Teleports you to the configured spawn location
-
-## `/setspawn`
-
-Sets the server's spawn location
-
-Aliases: `addspawn`, `createspawn`
-
-
-## `/delspawn`
-
-Remove the server's spawn location
-
-Aliases: `deletespawn`, `rmspawn`, `removespawn`
