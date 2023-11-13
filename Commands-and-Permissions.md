@@ -1,3 +1,9 @@
+# Alert
+
+`/alert <message>`
+
+Sends an alert broadcast to all players on the server/network
+
 # Home
 
 ## Usage
