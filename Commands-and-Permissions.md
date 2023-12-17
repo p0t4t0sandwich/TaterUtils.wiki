@@ -40,6 +40,14 @@ Functionally identical to `/home del [name]`
 
 Aliases: `deletehome`, `rmhome`, `removehome`
 
+# Ping
+
+`/ping [player]`
+
+Gets the ping of a player
+
+Permissions: `taterutils.command.ping`, `taterutils.command.ping.others`
+
 # Send
 
 `/send <player> <server>`
