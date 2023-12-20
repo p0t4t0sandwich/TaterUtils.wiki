@@ -4,6 +4,18 @@
 
 Sends an alert broadcast to all players on the server/network
 
+# GameMode
+
+`/gm <mode> [player]`
+
+Changes a player's (or your own) gamemode
+
+Acceptable values for `mode`: `survival`, `s`, `0`, `creative`, `c`, `1`, `adventure`, `a`, `2`, `spectator`, `sp`, `3`
+
+Aliases: `gms`, `gmc`, `gma`, `gmsp`
+
+Permissions: `taterutils.command.gamemode`, `taterutils.command.gamemode.others`, `taterutils.command.survival`, `taterutils.command.creative`, `taterutils.command.adventure`, `taterutils.command.spectator`
+
 # Home
 
 ## Usage
