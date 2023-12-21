@@ -16,6 +16,16 @@ Aliases: `gms`, `gmc`, `gma`, `gmsp`
 
 Permissions: `taterutils.command.gamemode`, `taterutils.command.gamemode.others`, `taterutils.command.survival`, `taterutils.command.creative`, `taterutils.command.adventure`, `taterutils.command.spectator`
 
+# GodMode
+
+`/godmode [player]`
+
+Changes a player's (or your own) godmode status
+
+Aliases: `god`
+
+Permissions: `taterutils.command.godmode`, `taterutils.command.godmode.others`
+
 # Home
 
 ## Usage
